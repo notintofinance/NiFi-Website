@@ -98,7 +98,8 @@ export const services = [
 // Previous partnerships, grouped by the relationship NiFi has confirmed.
 // White monochrome logos live in public/partners/mono (generated from the
 // approved logos in public/partners). All logos were supplied by NiFi or come
-// from its partnership deck.
+// from its partnership deck. `stacked` marks a logo whose name sits under the
+// mark, so it gets more height to keep the name readable.
 export const partnerGroups = [
   { id: "academy", label: "NiFi Academy partners" },
   { id: "partners", label: "Business Partners" },
@@ -121,6 +122,7 @@ export const partners = [
   { group: "partners", name: "Doo Financials", file: "doo-financials.png", w: 250, h: 69 },
   { group: "partners", name: "finplan.id", file: "finplan.png", w: 316, h: 90 },
   { group: "partners", name: "ICMSS UI", file: "icmss-ui.png", w: 220, h: 218 },
+  { group: "partners", name: "PT Raharja Energi Cepu Tbk", file: "raharja-energi-cepu.png", w: 480, h: 407, stacked: true },
 ];
 
 // NiFi Academy material (posters supplied by NiFi). The incubation program

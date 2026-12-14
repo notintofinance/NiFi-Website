@@ -47,7 +47,7 @@ export default function PartnerMarquee() {
                     width={p.w}
                     height={p.h}
                     className={`${
-                      p.w / p.h < 2.8 ? "max-h-10" : "max-h-7"
+                      p.stacked ? "max-h-14" : p.w / p.h < 2.8 ? "max-h-10" : "max-h-7"
                     } w-auto max-w-full object-contain opacity-75`}
                   />
                 </li>

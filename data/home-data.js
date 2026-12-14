@@ -268,8 +268,22 @@ const primers = [
 export const primerIds = primers.map((p) => p.key);
 export const getPrimers = (lang) => primers.map((p) => ({ id: p.key, ...pick(lang)(p) }));
 
-// Community: real NiFi photos (public/community, public/content/events).
+// Community: real NiFi photos (public/community, public/content/events),
+// newest event first. The first one also fills the "Gabung" panel on Home.
 const moments = [
+  {
+    src: "/content/events/not-into-padel.jpg",
+    w: 1600,
+    h: 1066,
+    id: {
+      alt: "Peserta Not Into Padel, event networking padel NiFi bersama PT Raharja Energi Cepu Tbk, berfoto bersama di lapangan padel",
+      caption: "Not Into Padel, networking padel bersama PT Raharja Energi Cepu Tbk",
+    },
+    en: {
+      alt: "Guests at Not Into Padel, a NiFi padel networking event with PT Raharja Energi Cepu Tbk, in a group photo on the court",
+      caption: "Not Into Padel, a padel networking event with PT Raharja Energi Cepu Tbk",
+    },
+  },
   {
     src: "/content/events/doo-financial-event.jpg",
     w: 1600,
@@ -283,13 +297,6 @@ const moments = [
     h: 1200,
     id: { alt: "Anggota komunitas NiFi berkumpul di acara meetup bulan Ramadan", caption: "Meetup komunitas" },
     en: { alt: "NiFi community members gathered at a Ramadan meetup", caption: "Community meetup" },
-  },
-  {
-    src: "/community/activity-dinner.jpg",
-    w: 1200,
-    h: 1600,
-    id: { alt: "Anggota komunitas NiFi makan malam bersama", caption: "Makan malam bersama" },
-    en: { alt: "NiFi community members having dinner together", caption: "Group dinner" },
   },
   {
     src: "/community/nifiberbagi-1.jpg",

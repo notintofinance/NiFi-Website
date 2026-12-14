@@ -88,6 +88,10 @@ export const businessCopy = {
       steps: ["Open recruitment", "Inkubasi dengan mentor", "Company visit", "Kelulusan"],
     },
     events: [
+      {
+        alt: "Peserta Not Into Padel, event networking padel NiFi bersama PT Raharja Energi Cepu Tbk, berfoto bersama di lapangan padel",
+        caption: "Not Into Padel: networking padel bersama PT Raharja Energi Cepu Tbk",
+      },
       { alt: "Anggota komunitas NiFi dan tamu berfoto bersama di event dengan Doo Financial", caption: "Event NiFi dengan Doo Financial" },
       { alt: "Anggota komunitas NiFi berkumpul di sebuah meetup", caption: "Meetup komunitas NiFi" },
       { alt: "Relawan NiFi di kegiatan amal #NiFiBerbagi, wajah ditutup demi privasi", caption: "Kegiatan amal #NiFiBerbagi" },
@@ -119,7 +123,7 @@ export const businessCopy = {
         addOn: "Promosi berbayar bisa ditambahkan di luar jangkauan organik kami.",
       },
       events: {
-        lead: "Jangkau komunitas NiFi secara online, tatap muka, dan di Discord. Kami mengadakan kelas online dan kegiatan amal #NiFiBerbagi, bootcamp, meetup, dan event dengan partner, dan bisa merancang aktivasi sesuai tujuanmu.",
+        lead: "Jangkau komunitas NiFi secara online, tatap muka, dan di Discord. Kami mengadakan kelas online dan kegiatan amal #NiFiBerbagi, bootcamp, meetup, networking padel, dan event dengan partner, dan bisa merancang aktivasi sesuai tujuanmu.",
         includes: [
           "Sponsor event dan bootcamp",
           "Menjadi co-host atau sponsor satu sesi kelas online",
@@ -223,6 +227,10 @@ export const businessCopy = {
       steps: ["Open recruitment", "Incubation with mentors", "Company visit", "Graduation"],
     },
     events: [
+      {
+        alt: "Guests at Not Into Padel, a NiFi padel networking event with PT Raharja Energi Cepu Tbk, in a group photo on the court",
+        caption: "Not Into Padel: padel networking with PT Raharja Energi Cepu Tbk",
+      },
       { alt: "NiFi community members and guests in a group photo at an event with Doo Financial", caption: "NiFi event with Doo Financial" },
       { alt: "NiFi community members together at a meetup", caption: "NiFi community meetup" },
       { alt: "NiFi volunteers at a #NiFiBerbagi charity activity, faces covered for privacy", caption: "#NiFiBerbagi charity activity" },
@@ -254,7 +262,7 @@ export const businessCopy = {
         addOn: "Paid promotion can be added on top of our organic reach.",
       },
       events: {
-        lead: "Reach the NiFi community online, in person and on Discord. We run #NiFiBerbagi online classes and charity activities, bootcamps, meetups and events with partners, and we can plan an activation around your goals.",
+        lead: "Reach the NiFi community online, in person and on Discord. We run #NiFiBerbagi online classes and charity activities, bootcamps, meetups, padel networking and events with partners, and we can plan an activation around your goals.",
         includes: [
           "Event and bootcamp sponsorship",
           "Co-hosting or sponsoring an online class session",

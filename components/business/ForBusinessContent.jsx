@@ -16,6 +16,7 @@ import { businessCopy } from "@/data/business-copy";
 
 const micro = "text-xs font-medium uppercase tracking-[0.18em] text-slate-400";
 const EVENT_SHOTS = [
+  { src: "/content/events/not-into-padel.jpg", w: 1600, h: 1066 },
   { src: "/content/events/doo-financial-event.jpg", w: 1600, h: 1066 },
   { src: "/community/activity-ramadan.jpg", w: 1600, h: 1200 },
   { src: "/community/nifiberbagi-1.jpg", w: 1600, h: 900 },
@@ -88,7 +89,7 @@ function Events({ c }) {
   return (
     <div className="space-y-3 sm:space-y-4">
       <Shot {...lead} sizes="(max-width: 1024px) 100vw, 700px" imgClassName="aspect-[3/2] h-auto w-full object-cover" />
-      <div className="grid grid-cols-2 gap-3 sm:gap-4">
+      <div className="grid grid-cols-3 gap-3 sm:gap-4">
         {rest.map((shot) => (
           <Shot key={shot.src} {...shot} imgClassName="aspect-[4/3] h-auto w-full object-cover" />
         ))}
@@ -312,14 +313,18 @@ export default function ForBusinessContent() {
                   {partners
                     .filter((p) => p.group === g.id)
                     .map((p) => (
-                      <li key={p.file} title={p.name} className="flex h-12 items-center justify-center bg-ink-900 px-3">
+                      <li
+                        key={p.file}
+                        title={p.name}
+                        className="flex h-12 items-center justify-center bg-ink-900 px-3 odd:last:col-span-2"
+                      >
                         <Image
                           src={`/partners/mono/${p.file}`}
                           alt={p.name}
                           width={p.w}
                           height={p.h}
                           className={`${
-                            p.w / p.h < 2.8 ? "max-h-9" : "max-h-6"
+                            p.stacked ? "max-h-11" : p.w / p.h < 2.8 ? "max-h-9" : "max-h-6"
                           } w-auto max-w-[80%] object-contain opacity-90`}
                         />
                       </li>
